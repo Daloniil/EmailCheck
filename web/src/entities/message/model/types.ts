@@ -1,0 +1,20 @@
+export type MailMessage = {
+  id: string;
+  runId: string;
+  account: string;
+  folder: "INBOX" | "SPAM";
+  fromName: string | null;
+  fromAddress: string | null;
+  subject: string | null;
+  receivedAt: string | null;
+  relevant: boolean;
+  kind: string;
+  company: string | null;
+  role: string | null;
+  summary: string | null;
+  analysisError: string | null;
+  telegramSentAt: string | null;
+  telegramError: string | null;
+  createdAt: string;
+  gmailUrl: string | null;
+};
